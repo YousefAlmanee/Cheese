@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "@fontsource/unbounded/500.css";
 import "@fontsource/unbounded/700.css";
 import "@fontsource-variable/manrope";
@@ -28,6 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <div className="app">{children}</div>
+        <Analytics />
       </body>
     </html>
   );
